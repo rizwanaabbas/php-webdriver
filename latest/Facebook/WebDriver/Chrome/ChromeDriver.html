@@ -36,6 +36,7 @@
                                             <option value="../../../../1.1.3/index.html" data-version="1.1.3">1.1.3</option>
                                             <option value="../../../../1.2.0/index.html" data-version="1.2.0">1.2.0</option>
                                             <option value="../../../../1.3.0/index.html" data-version="1.3.0">1.3.0</option>
+                                            <option value="../../../../1.4.0/index.html" data-version="1.4.0">1.4.0</option>
                                             <option value="../../../../community/index.html" data-version="community">community branch</option>
                                             <option value="../../../../master/index.html" data-version="master">master branch (unmaintained)</option>
                                     </select>
@@ -100,7 +101,7 @@
     </div>
 
     <p>    class
-    <strong>ChromeDriver</strong>        extends <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a>        (<a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Chrome/ChromeDriver.php">View source</a>)
+    <strong>ChromeDriver</strong>        extends <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a>        (<a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Chrome/ChromeDriver.php">View source</a>)
 </p>
 
         
@@ -179,7 +180,7 @@
                     
                 </div>
                 <div class="col-md-8 type">
-                    <a href="#method___construct">__construct</a>(<a href="../../../Facebook/WebDriver/Remote/HttpCommandExecutor.html"><abbr title="Facebook\WebDriver\Remote\HttpCommandExecutor">HttpCommandExecutor</abbr></a> $commandExecutor, $sessionId, <a href="../../../Facebook/WebDriver/WebDriverCapabilities.html"><abbr title="Facebook\WebDriver\WebDriverCapabilities">WebDriverCapabilities</abbr></a> $capabilities = null)
+                    <a href="#method___construct">__construct</a>(<a href="../../../Facebook/WebDriver/Remote/HttpCommandExecutor.html"><abbr title="Facebook\WebDriver\Remote\HttpCommandExecutor">HttpCommandExecutor</abbr></a> $commandExecutor, string $sessionId, <a href="../../../Facebook/WebDriver/WebDriverCapabilities.html"><abbr title="Facebook\WebDriver\WebDriverCapabilities">WebDriverCapabilities</abbr></a> $capabilities = null)
         
                                             <p class="no-description">No description</p>
                                     </div>
@@ -194,17 +195,6 @@
         
                                             <p>Always throws an exception. Use ChromeDriver::start() instead.</p>                </div>
                 <div class="col-md-2"></div>
-            </div>
-                    <div class="row">
-                <div class="col-md-2 type">
-                    static&nbsp;<a href="../../../Facebook/WebDriver/Remote/DesiredCapabilities.html"><abbr title="Facebook\WebDriver\Remote\DesiredCapabilities">DesiredCapabilities</abbr></a>
-                </div>
-                <div class="col-md-8 type">
-                    <a href="#method_castToDesiredCapabilitiesObject">castToDesiredCapabilitiesObject</a>(array|<a href="../../../Facebook/WebDriver/Remote/DesiredCapabilities.html"><abbr title="Facebook\WebDriver\Remote\DesiredCapabilities">DesiredCapabilities</abbr></a>|null $desired_capabilities = null)
-        
-                                            <p>Cast legacy types (array or null) to DesiredCapabilities object. To be removed in future when instance of
-DesiredCapabilities will be required.</p>                </div>
-                <div class="col-md-2"><small>from&nbsp;<a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_castToDesiredCapabilitiesObject"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a></small></div>
             </div>
                     <div class="row">
                 <div class="col-md-2 type">
@@ -323,9 +313,7 @@ DesiredCapabilities will be required.</p>                </div>
                 <div class="col-md-8 type">
                     <a href="#method_executeScript">executeScript</a>(string $script, array $arguments = [])
         
-                                            <p>Inject a snippet of JavaScript into the page for execution in the context
-of the currently selected frame. The executed script is assumed to be
-synchronous and the result of evaluating the script will be returned.</p>                </div>
+                                            <p>Inject a snippet of JavaScript into the page for execution in the context of the currently selected frame.</p>                </div>
                 <div class="col-md-2"><small>from&nbsp;<a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_executeScript"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a></small></div>
             </div>
                     <div class="row">
@@ -335,8 +323,8 @@ synchronous and the result of evaluating the script will be returned.</p>       
                 <div class="col-md-8 type">
                     <a href="#method_executeAsyncScript">executeAsyncScript</a>(string $script, array $arguments = [])
         
-                                            <p>Inject a snippet of JavaScript into the page for asynchronous execution in
-the context of the currently selected frame.</p>                </div>
+                                            <p>Inject a snippet of JavaScript into the page for asynchronous execution in the context of the currently selected
+frame.</p>                </div>
                 <div class="col-md-2"><small>from&nbsp;<a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_executeAsyncScript"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a></small></div>
             </div>
                     <div class="row">
@@ -424,17 +412,6 @@ the context of the currently selected frame.</p>                </div>
             </div>
                     <div class="row">
                 <div class="col-md-2 type">
-                    <a href="../../../Facebook/WebDriver/Remote/RemoteExecuteMethod.html"><abbr title="Facebook\WebDriver\Remote\RemoteExecuteMethod">RemoteExecuteMethod</abbr></a>
-                </div>
-                <div class="col-md-8 type">
-                    <a href="#method_getExecuteMethod">getExecuteMethod</a>()
-        
-                                            <p class="no-description">No description</p>
-                                    </div>
-                <div class="col-md-2"><small>from&nbsp;<a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_getExecuteMethod"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a></small></div>
-            </div>
-                    <div class="row">
-                <div class="col-md-2 type">
                     <a href="../../../Facebook/WebDriver/Interactions/WebDriverActions.html"><abbr title="Facebook\WebDriver\Interactions\WebDriverActions">WebDriverActions</abbr></a>
                 </div>
                 <div class="col-md-8 type">
@@ -442,16 +419,6 @@ the context of the currently selected frame.</p>                </div>
         
                                             <p>Construct a new action builder.</p>                </div>
                 <div class="col-md-2"><small>from&nbsp;<a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_action"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a></small></div>
-            </div>
-                    <div class="row">
-                <div class="col-md-2 type">
-                    <a href="../../../Facebook/WebDriver/Remote/RemoteWebElement.html"><abbr title="Facebook\WebDriver\Remote\RemoteWebElement">RemoteWebElement</abbr></a>
-                </div>
-                <div class="col-md-8 type">
-                    <a href="#method_newElement">newElement</a>(string $id)
-        
-                                            <p>Return the WebDriverElement with the given id.</p>                </div>
-                <div class="col-md-2"><small>from&nbsp;<a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_newElement"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a></small></div>
             </div>
                     <div class="row">
                 <div class="col-md-2 type">
@@ -526,6 +493,48 @@ the context of the currently selected frame.</p>                </div>
             </div>
                     <div class="row">
                 <div class="col-md-2 type">
+                    array
+                </div>
+                <div class="col-md-8 type">
+                    <a href="#method_prepareScriptArguments">prepareScriptArguments</a>(array $arguments)
+        
+                                            <p>Prepare arguments for JavaScript injection</p>                </div>
+                <div class="col-md-2"><small>from&nbsp;<a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_prepareScriptArguments"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a></small></div>
+            </div>
+                    <div class="row">
+                <div class="col-md-2 type">
+                    <a href="../../../Facebook/WebDriver/Remote/RemoteExecuteMethod.html"><abbr title="Facebook\WebDriver\Remote\RemoteExecuteMethod">RemoteExecuteMethod</abbr></a>
+                </div>
+                <div class="col-md-8 type">
+                    <a href="#method_getExecuteMethod">getExecuteMethod</a>()
+        
+                                            <p class="no-description">No description</p>
+                                    </div>
+                <div class="col-md-2"><small>from&nbsp;<a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_getExecuteMethod"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a></small></div>
+            </div>
+                    <div class="row">
+                <div class="col-md-2 type">
+                    <a href="../../../Facebook/WebDriver/Remote/RemoteWebElement.html"><abbr title="Facebook\WebDriver\Remote\RemoteWebElement">RemoteWebElement</abbr></a>
+                </div>
+                <div class="col-md-8 type">
+                    <a href="#method_newElement">newElement</a>(string $id)
+        
+                                            <p>Return the WebDriverElement with the given id.</p>                </div>
+                <div class="col-md-2"><small>from&nbsp;<a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_newElement"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a></small></div>
+            </div>
+                    <div class="row">
+                <div class="col-md-2 type">
+                    static&nbsp;<a href="../../../Facebook/WebDriver/Remote/DesiredCapabilities.html"><abbr title="Facebook\WebDriver\Remote\DesiredCapabilities">DesiredCapabilities</abbr></a>
+                </div>
+                <div class="col-md-8 type">
+                    <a href="#method_castToDesiredCapabilitiesObject">castToDesiredCapabilitiesObject</a>(array|<a href="../../../Facebook/WebDriver/Remote/DesiredCapabilities.html"><abbr title="Facebook\WebDriver\Remote\DesiredCapabilities">DesiredCapabilities</abbr></a>|null $desired_capabilities = null)
+        
+                                            <p>Cast legacy types (array or null) to DesiredCapabilities object. To be removed in future when instance of
+DesiredCapabilities will be required.</p>                </div>
+                <div class="col-md-2"><small>from&nbsp;<a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_castToDesiredCapabilitiesObject"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a></small></div>
+            </div>
+                    <div class="row">
+                <div class="col-md-2 type">
                     static&nbsp;
                 </div>
                 <div class="col-md-8 type">
@@ -554,9 +563,9 @@ the context of the currently selected frame.</p>                </div>
             <div id="method-details">
                     <div class="method-item">
                     <h3 id="method___construct">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method___construct"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L62">line 62</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method___construct"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L67">line 67</a></div>
         <code>            protected        
-    <strong>__construct</strong>(<a href="../../../Facebook/WebDriver/Remote/HttpCommandExecutor.html"><abbr title="Facebook\WebDriver\Remote\HttpCommandExecutor">HttpCommandExecutor</abbr></a> $commandExecutor, $sessionId, <a href="../../../Facebook/WebDriver/WebDriverCapabilities.html"><abbr title="Facebook\WebDriver\WebDriverCapabilities">WebDriverCapabilities</abbr></a> $capabilities = null)
+    <strong>__construct</strong>(<a href="../../../Facebook/WebDriver/Remote/HttpCommandExecutor.html"><abbr title="Facebook\WebDriver\Remote\HttpCommandExecutor">HttpCommandExecutor</abbr></a> $commandExecutor, string $sessionId, <a href="../../../Facebook/WebDriver/WebDriverCapabilities.html"><abbr title="Facebook\WebDriver\WebDriverCapabilities">WebDriverCapabilities</abbr></a> $capabilities = null)
         </code>
     </h3>
     <div class="details">
@@ -573,7 +582,7 @@ the context of the currently selected frame.</p>                </div>
                 <td></td>
             </tr>
                     <tr>
-                <td></td>
+                <td>string</td>
                 <td>$sessionId</td>
                 <td></td>
             </tr>
@@ -593,7 +602,7 @@ the context of the currently selected frame.</p>                </div>
             </div>
                     <div class="method-item">
                     <h3 id="method_create">
-        <div class="location">at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Chrome/ChromeDriver.php#L60">line 60</a></div>
+        <div class="location">at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Chrome/ChromeDriver.php#L68">line 68</a></div>
         <code>        static            <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a>
     <strong>create</strong>(string $selenium_server_url = &#039;http://localhost:4444/wd/hub&#039;, <a href="../../../Facebook/WebDriver/Remote/DesiredCapabilities.html"><abbr title="Facebook\WebDriver\Remote\DesiredCapabilities">DesiredCapabilities</abbr></a>|array $desired_capabilities = null, int|null $connection_timeout_in_ms = null, int|null $request_timeout_in_ms = null, string|null $http_proxy = null, int|null $http_proxy_port = null, <a href="../../../Facebook/WebDriver/Remote/DesiredCapabilities.html"><abbr title="Facebook\WebDriver\Remote\DesiredCapabilities">DesiredCapabilities</abbr></a> $required_capabilities = null)
         </code>
@@ -671,49 +680,8 @@ the context of the currently selected frame.</p>                </div>
 
             </div>
                     <div class="method-item">
-                    <h3 id="method_castToDesiredCapabilitiesObject">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_castToDesiredCapabilitiesObject"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L136">line 136</a></div>
-        <code>        static    protected        <a href="../../../Facebook/WebDriver/Remote/DesiredCapabilities.html"><abbr title="Facebook\WebDriver\Remote\DesiredCapabilities">DesiredCapabilities</abbr></a>
-    <strong>castToDesiredCapabilitiesObject</strong>(array|<a href="../../../Facebook/WebDriver/Remote/DesiredCapabilities.html"><abbr title="Facebook\WebDriver\Remote\DesiredCapabilities">DesiredCapabilities</abbr></a>|null $desired_capabilities = null)
-        </code>
-    </h3>
-    <div class="details">
-            
-    
-
-                    <div class="method-description">
-                                    <p>Cast legacy types (array or null) to DesiredCapabilities object. To be removed in future when instance of
-DesiredCapabilities will be required.</p>                                </div>
-                <div class="tags">
-                            <h4>Parameters</h4>
-
-                    <table class="table table-condensed">
-                    <tr>
-                <td>array|<a href="../../../Facebook/WebDriver/Remote/DesiredCapabilities.html"><abbr title="Facebook\WebDriver\Remote\DesiredCapabilities">DesiredCapabilities</abbr></a>|null</td>
-                <td>$desired_capabilities</td>
-                <td></td>
-            </tr>
-            </table>
-
-            
-                            <h4>Return Value</h4>
-
-                    <table class="table table-condensed">
-        <tr>
-            <td><a href="../../../Facebook/WebDriver/Remote/DesiredCapabilities.html"><abbr title="Facebook\WebDriver\Remote\DesiredCapabilities">DesiredCapabilities</abbr></a></td>
-            <td></td>
-        </tr>
-    </table>
-
-            
-            
-                    </div>
-    </div>
-
-            </div>
-                    <div class="method-item">
                     <h3 id="method_createBySessionID">
-        <div class="location">at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Chrome/ChromeDriver.php#L81">line 81</a></div>
+        <div class="location">at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Chrome/ChromeDriver.php#L89">line 89</a></div>
         <code>        static            <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a>
     <strong>createBySessionID</strong>($session_id, $selenium_server_url = &#039;http://localhost:4444/wd/hub&#039;)
         </code>
@@ -767,7 +735,7 @@ DesiredCapabilities will be required.</p>                                </div>
             </div>
                     <div class="method-item">
                     <h3 id="method_close">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_close"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L171">line 171</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_close"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L156">line 156</a></div>
         <code>                    <a href="../../../Facebook/WebDriver/WebDriver.html"><abbr title="Facebook\WebDriver\WebDriver">WebDriver</abbr></a>
     <strong>close</strong>()
         </code>
@@ -797,7 +765,7 @@ DesiredCapabilities will be required.</p>                                </div>
             </div>
                     <div class="method-item">
                     <h3 id="method_findElement">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_findElement"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L185">line 185</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_findElement"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L170">line 170</a></div>
         <code>                    <a href="../../../Facebook/WebDriver/WebDriverElement.html"><abbr title="Facebook\WebDriver\WebDriverElement">WebDriverElement</abbr></a>
     <strong>findElement</strong>(<a href="../../../Facebook/WebDriver/WebDriverBy.html"><abbr title="Facebook\WebDriver\WebDriverBy">WebDriverBy</abbr></a> $by)
         </code>
@@ -847,7 +815,7 @@ DesiredCapabilities will be required.</p>                                </div>
             </div>
                     <div class="method-item">
                     <h3 id="method_findElements">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_findElements"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L203">line 203</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_findElements"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L188">line 188</a></div>
         <code>                    <a href="../../../Facebook/WebDriver/WebDriverElement.html"><abbr title="Facebook\WebDriver\WebDriverElement">WebDriverElement</abbr></a>[]
     <strong>findElements</strong>(<a href="../../../Facebook/WebDriver/WebDriverBy.html"><abbr title="Facebook\WebDriver\WebDriverBy">WebDriverBy</abbr></a> $by)
         </code>
@@ -897,7 +865,7 @@ DesiredCapabilities will be required.</p>                                </div>
             </div>
                     <div class="method-item">
                     <h3 id="method_get">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_get"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L226">line 226</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_get"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L211">line 211</a></div>
         <code>                    <a href="../../../Facebook/WebDriver/WebDriver.html"><abbr title="Facebook\WebDriver\WebDriver">WebDriver</abbr></a>
     <strong>get</strong>(string $url)
         </code>
@@ -937,7 +905,7 @@ DesiredCapabilities will be required.</p>                                </div>
             </div>
                     <div class="method-item">
                     <h3 id="method_getCurrentURL">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_getCurrentURL"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L239">line 239</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_getCurrentURL"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L224">line 224</a></div>
         <code>                    string
     <strong>getCurrentURL</strong>()
         </code>
@@ -967,7 +935,7 @@ DesiredCapabilities will be required.</p>                                </div>
             </div>
                     <div class="method-item">
                     <h3 id="method_getPageSource">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_getPageSource"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L249">line 249</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_getPageSource"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L234">line 234</a></div>
         <code>                    string
     <strong>getPageSource</strong>()
         </code>
@@ -997,7 +965,7 @@ DesiredCapabilities will be required.</p>                                </div>
             </div>
                     <div class="method-item">
                     <h3 id="method_getTitle">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_getTitle"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L259">line 259</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_getTitle"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L244">line 244</a></div>
         <code>                    string
     <strong>getTitle</strong>()
         </code>
@@ -1027,7 +995,7 @@ DesiredCapabilities will be required.</p>                                </div>
             </div>
                     <div class="method-item">
                     <h3 id="method_getWindowHandle">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_getWindowHandle"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L269">line 269</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_getWindowHandle"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L254">line 254</a></div>
         <code>                    string
     <strong>getWindowHandle</strong>()
         </code>
@@ -1057,7 +1025,7 @@ DesiredCapabilities will be required.</p>                                </div>
             </div>
                     <div class="method-item">
                     <h3 id="method_getWindowHandles">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_getWindowHandles"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L282">line 282</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_getWindowHandles"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L267">line 267</a></div>
         <code>                    array
     <strong>getWindowHandles</strong>()
         </code>
@@ -1087,7 +1055,7 @@ DesiredCapabilities will be required.</p>                                </div>
             </div>
                     <div class="method-item">
                     <h3 id="method_quit">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_quit"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L290">line 290</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_quit"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L275">line 275</a></div>
         <code>                    
     <strong>quit</strong>()
         </code>
@@ -1108,7 +1076,7 @@ DesiredCapabilities will be required.</p>                                </div>
             </div>
                     <div class="method-item">
                     <h3 id="method_executeScript">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_executeScript"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L328">line 328</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_executeScript"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L289">line 289</a></div>
         <code>                    mixed
     <strong>executeScript</strong>(string $script, array $arguments = [])
         </code>
@@ -1118,9 +1086,7 @@ DesiredCapabilities will be required.</p>                                </div>
     
 
                     <div class="method-description">
-                                    <p>Inject a snippet of JavaScript into the page for execution in the context
-of the currently selected frame. The executed script is assumed to be
-synchronous and the result of evaluating the script will be returned.</p>                                </div>
+                                    <p>Inject a snippet of JavaScript into the page for execution in the context of the currently selected frame.</p>                    <p>The executed script is assumed to be synchronous and the result of evaluating the script will be returned.</p>            </div>
                 <div class="tags">
                             <h4>Parameters</h4>
 
@@ -1155,7 +1121,7 @@ synchronous and the result of evaluating the script will be returned.</p>       
             </div>
                     <div class="method-item">
                     <h3 id="method_executeAsyncScript">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_executeAsyncScript"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L351">line 351</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_executeAsyncScript"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L311">line 311</a></div>
         <code>                    mixed
     <strong>executeAsyncScript</strong>(string $script, array $arguments = [])
         </code>
@@ -1165,9 +1131,10 @@ synchronous and the result of evaluating the script will be returned.</p>       
     
 
                     <div class="method-description">
-                                    <p>Inject a snippet of JavaScript into the page for asynchronous execution in
-the context of the currently selected frame.</p>                    <p>The driver will pass a callback as the last argument to the snippet, and
-block until the callback is invoked.</p>            </div>
+                                    <p>Inject a snippet of JavaScript into the page for asynchronous execution in the context of the currently selected
+frame.</p>                    <p>The driver will pass a callback as the last argument to the snippet, and block until the callback is invoked.</p>
+
+<p>You may need to define script timeout using <code>setScriptTimeout()</code> method of <code>WebDriverTimeouts</code> first.</p>            </div>
                 <div class="tags">
                             <h4>Parameters</h4>
 
@@ -1196,22 +1163,13 @@ block until the callback is invoked.</p>            </div>
 
             
             
-                            <h4>See also</h4>
-
-                    <table class="table table-condensed">
-                    <tr>
-                <td>WebDriverExecuteAsyncScriptTestCase</td>
-                <td></td>
-            </tr>
-            </table>
-
                     </div>
     </div>
 
             </div>
                     <div class="method-item">
                     <h3 id="method_takeScreenshot">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_takeScreenshot"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L370">line 370</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_takeScreenshot"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L330">line 330</a></div>
         <code>                    string
     <strong>takeScreenshot</strong>(string $save_as = null)
         </code>
@@ -1251,7 +1209,7 @@ block until the callback is invoked.</p>            </div>
             </div>
                     <div class="method-item">
                     <h3 id="method_wait">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_wait"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L395">line 395</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_wait"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L356">line 356</a></div>
         <code>                    <a href="../../../Facebook/WebDriver/WebDriverWait.html"><abbr title="Facebook\WebDriver\WebDriverWait">WebDriverWait</abbr></a>
     <strong>wait</strong>(int $timeout_in_second = 30, int $interval_in_millisecond = 250)
         </code>
@@ -1263,9 +1221,9 @@ block until the callback is invoked.</p>            </div>
                     <div class="method-description">
                                     <p>Construct a new WebDriverWait by the current WebDriver instance.</p>                    <p>Sample usage:</p>
 
-<p>$driver->wait(20, 1000)->until(
+<p><code>$driver-&gt;wait(20, 1000)-&gt;until(
     WebDriverExpectedCondition::titleIs('WebDriver Page')
-  );</p>            </div>
+  );</code></p>            </div>
                 <div class="tags">
                             <h4>Parameters</h4>
 
@@ -1300,7 +1258,7 @@ block until the callback is invoked.</p>            </div>
             </div>
                     <div class="method-item">
                     <h3 id="method_manage">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_manage"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L409">line 409</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_manage"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L370">line 370</a></div>
         <code>                    <a href="../../../Facebook/WebDriver/WebDriverOptions.html"><abbr title="Facebook\WebDriver\WebDriverOptions">WebDriverOptions</abbr></a>
     <strong>manage</strong>()
         </code>
@@ -1330,7 +1288,7 @@ block until the callback is invoked.</p>            </div>
             </div>
                     <div class="method-item">
                     <h3 id="method_navigate">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_navigate"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L420">line 420</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_navigate"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L381">line 381</a></div>
         <code>                    <a href="../../../Facebook/WebDriver/WebDriverNavigation.html"><abbr title="Facebook\WebDriver\WebDriverNavigation">WebDriverNavigation</abbr></a>
     <strong>navigate</strong>()
         </code>
@@ -1369,7 +1327,7 @@ block until the callback is invoked.</p>            </div>
             </div>
                     <div class="method-item">
                     <h3 id="method_switchTo">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_switchTo"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L431">line 431</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_switchTo"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L392">line 392</a></div>
         <code>                    <a href="../../../Facebook/WebDriver/WebDriverTargetLocator.html"><abbr title="Facebook\WebDriver\WebDriverTargetLocator">WebDriverTargetLocator</abbr></a>
     <strong>switchTo</strong>()
         </code>
@@ -1408,7 +1366,7 @@ block until the callback is invoked.</p>            </div>
             </div>
                     <div class="method-item">
                     <h3 id="method_getMouse">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_getMouse"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L439">line 439</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_getMouse"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L400">line 400</a></div>
         <code>                    <a href="../../../Facebook/WebDriver/WebDriverMouse.html"><abbr title="Facebook\WebDriver\WebDriverMouse">WebDriverMouse</abbr></a>
     <strong>getMouse</strong>()
         </code>
@@ -1436,7 +1394,7 @@ block until the callback is invoked.</p>            </div>
             </div>
                     <div class="method-item">
                     <h3 id="method_getKeyboard">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_getKeyboard"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L451">line 451</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_getKeyboard"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L412">line 412</a></div>
         <code>                    <abbr title="Facebook\WebDriver\WebDriverKeyBoard">WebDriverKeyBoard</abbr>
     <strong>getKeyboard</strong>()
         </code>
@@ -1464,7 +1422,7 @@ block until the callback is invoked.</p>            </div>
             </div>
                     <div class="method-item">
                     <h3 id="method_getTouch">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_getTouch"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L463">line 463</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_getTouch"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L424">line 424</a></div>
         <code>                    <a href="../../../Facebook/WebDriver/Remote/RemoteTouchScreen.html"><abbr title="Facebook\WebDriver\Remote\RemoteTouchScreen">RemoteTouchScreen</abbr></a>
     <strong>getTouch</strong>()
         </code>
@@ -1491,36 +1449,8 @@ block until the callback is invoked.</p>            </div>
 
             </div>
                     <div class="method-item">
-                    <h3 id="method_getExecuteMethod">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_getExecuteMethod"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L475">line 475</a></div>
-        <code>            protected        <a href="../../../Facebook/WebDriver/Remote/RemoteExecuteMethod.html"><abbr title="Facebook\WebDriver\Remote\RemoteExecuteMethod">RemoteExecuteMethod</abbr></a>
-    <strong>getExecuteMethod</strong>()
-        </code>
-    </h3>
-    <div class="details">
-            
-    
-
-                <div class="tags">
-            
-                            <h4>Return Value</h4>
-
-                    <table class="table table-condensed">
-        <tr>
-            <td><a href="../../../Facebook/WebDriver/Remote/RemoteExecuteMethod.html"><abbr title="Facebook\WebDriver\Remote\RemoteExecuteMethod">RemoteExecuteMethod</abbr></a></td>
-            <td></td>
-        </tr>
-    </table>
-
-            
-            
-                    </div>
-    </div>
-
-            </div>
-                    <div class="method-item">
                     <h3 id="method_action">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_action"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L489">line 489</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_action"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L438">line 438</a></div>
         <code>                    <a href="../../../Facebook/WebDriver/Interactions/WebDriverActions.html"><abbr title="Facebook\WebDriver\Interactions\WebDriverActions">WebDriverActions</abbr></a>
     <strong>action</strong>()
         </code>
@@ -1549,48 +1479,8 @@ block until the callback is invoked.</p>            </div>
 
             </div>
                     <div class="method-item">
-                    <h3 id="method_newElement">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_newElement"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L500">line 500</a></div>
-        <code>            protected        <a href="../../../Facebook/WebDriver/Remote/RemoteWebElement.html"><abbr title="Facebook\WebDriver\Remote\RemoteWebElement">RemoteWebElement</abbr></a>
-    <strong>newElement</strong>(string $id)
-        </code>
-    </h3>
-    <div class="details">
-            
-    
-
-                    <div class="method-description">
-                                    <p>Return the WebDriverElement with the given id.</p>                                </div>
-                <div class="tags">
-                            <h4>Parameters</h4>
-
-                    <table class="table table-condensed">
-                    <tr>
-                <td>string</td>
-                <td>$id</td>
-                <td>The id of the element to be created.</td>
-            </tr>
-            </table>
-
-            
-                            <h4>Return Value</h4>
-
-                    <table class="table table-condensed">
-        <tr>
-            <td><a href="../../../Facebook/WebDriver/Remote/RemoteWebElement.html"><abbr title="Facebook\WebDriver\Remote\RemoteWebElement">RemoteWebElement</abbr></a></td>
-            <td></td>
-        </tr>
-    </table>
-
-            
-            
-                    </div>
-    </div>
-
-            </div>
-                    <div class="method-item">
                     <h3 id="method_setCommandExecutor">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_setCommandExecutor"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L514">line 514</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_setCommandExecutor"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L452">line 452</a></div>
         <code>                    <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a>
     <strong>setCommandExecutor</strong>(<a href="../../../Facebook/WebDriver/WebDriverCommandExecutor.html"><abbr title="Facebook\WebDriver\WebDriverCommandExecutor">WebDriverCommandExecutor</abbr></a> $executor)
         <small><sup><span class="label label-danger">deprecated</span></sup></small></code>
@@ -1637,7 +1527,7 @@ block until the callback is invoked.</p>            </div>
             </div>
                     <div class="method-item">
                     <h3 id="method_getCommandExecutor">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_getCommandExecutor"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L526">line 526</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_getCommandExecutor"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L464">line 464</a></div>
         <code>                    <a href="../../../Facebook/WebDriver/Remote/HttpCommandExecutor.html"><abbr title="Facebook\WebDriver\Remote\HttpCommandExecutor">HttpCommandExecutor</abbr></a>
     <strong>getCommandExecutor</strong>()
         </code>
@@ -1667,7 +1557,7 @@ block until the callback is invoked.</p>            </div>
             </div>
                     <div class="method-item">
                     <h3 id="method_setSessionID">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_setSessionID"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L540">line 540</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_setSessionID"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L478">line 478</a></div>
         <code>                    <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a>
     <strong>setSessionID</strong>(string $session_id)
         <small><sup><span class="label label-danger">deprecated</span></sup></small></code>
@@ -1714,7 +1604,7 @@ block until the callback is invoked.</p>            </div>
             </div>
                     <div class="method-item">
                     <h3 id="method_getSessionID">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_getSessionID"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L552">line 552</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_getSessionID"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L490">line 490</a></div>
         <code>                    string
     <strong>getSessionID</strong>()
         </code>
@@ -1744,7 +1634,7 @@ block until the callback is invoked.</p>            </div>
             </div>
                     <div class="method-item">
                     <h3 id="method_getCapabilities">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_getCapabilities"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L562">line 562</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_getCapabilities"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L500">line 500</a></div>
         <code>                    <a href="../../../Facebook/WebDriver/WebDriverCapabilities.html"><abbr title="Facebook\WebDriver\WebDriverCapabilities">WebDriverCapabilities</abbr></a>
     <strong>getCapabilities</strong>()
         </code>
@@ -1774,7 +1664,7 @@ block until the callback is invoked.</p>            </div>
             </div>
                     <div class="method-item">
                     <h3 id="method_getAllSessions">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_getAllSessions"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L574">line 574</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_getAllSessions"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L512">line 512</a></div>
         <code>        static            array
     <strong>getAllSessions</strong>(string $selenium_server_url = &#039;http://localhost:4444/wd/hub&#039;, int $timeout_in_ms = 30000)
         </code>
@@ -1819,7 +1709,7 @@ block until the callback is invoked.</p>            </div>
             </div>
                     <div class="method-item">
                     <h3 id="method_execute">
-        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_execute"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Remote/RemoteWebDriver.php#L588">line 588</a></div>
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_execute"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L526">line 526</a></div>
         <code>                    mixed
     <strong>execute</strong>($command_name, array $params = [])
         </code>
@@ -1861,8 +1751,157 @@ block until the callback is invoked.</p>            </div>
 
             </div>
                     <div class="method-item">
+                    <h3 id="method_prepareScriptArguments">
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_prepareScriptArguments"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L549">line 549</a></div>
+        <code>            protected        array
+    <strong>prepareScriptArguments</strong>(array $arguments)
+        </code>
+    </h3>
+    <div class="details">
+            
+    
+
+                    <div class="method-description">
+                                    <p>Prepare arguments for JavaScript injection</p>                                </div>
+                <div class="tags">
+                            <h4>Parameters</h4>
+
+                    <table class="table table-condensed">
+                    <tr>
+                <td>array</td>
+                <td>$arguments</td>
+                <td></td>
+            </tr>
+            </table>
+
+            
+                            <h4>Return Value</h4>
+
+                    <table class="table table-condensed">
+        <tr>
+            <td>array</td>
+            <td></td>
+        </tr>
+    </table>
+
+            
+            
+                    </div>
+    </div>
+
+            </div>
+                    <div class="method-item">
+                    <h3 id="method_getExecuteMethod">
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_getExecuteMethod"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L569">line 569</a></div>
+        <code>            protected        <a href="../../../Facebook/WebDriver/Remote/RemoteExecuteMethod.html"><abbr title="Facebook\WebDriver\Remote\RemoteExecuteMethod">RemoteExecuteMethod</abbr></a>
+    <strong>getExecuteMethod</strong>()
+        </code>
+    </h3>
+    <div class="details">
+            
+    
+
+                <div class="tags">
+            
+                            <h4>Return Value</h4>
+
+                    <table class="table table-condensed">
+        <tr>
+            <td><a href="../../../Facebook/WebDriver/Remote/RemoteExecuteMethod.html"><abbr title="Facebook\WebDriver\Remote\RemoteExecuteMethod">RemoteExecuteMethod</abbr></a></td>
+            <td></td>
+        </tr>
+    </table>
+
+            
+            
+                    </div>
+    </div>
+
+            </div>
+                    <div class="method-item">
+                    <h3 id="method_newElement">
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_newElement"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L584">line 584</a></div>
+        <code>            protected        <a href="../../../Facebook/WebDriver/Remote/RemoteWebElement.html"><abbr title="Facebook\WebDriver\Remote\RemoteWebElement">RemoteWebElement</abbr></a>
+    <strong>newElement</strong>(string $id)
+        </code>
+    </h3>
+    <div class="details">
+            
+    
+
+                    <div class="method-description">
+                                    <p>Return the WebDriverElement with the given id.</p>                                </div>
+                <div class="tags">
+                            <h4>Parameters</h4>
+
+                    <table class="table table-condensed">
+                    <tr>
+                <td>string</td>
+                <td>$id</td>
+                <td>The id of the element to be created.</td>
+            </tr>
+            </table>
+
+            
+                            <h4>Return Value</h4>
+
+                    <table class="table table-condensed">
+        <tr>
+            <td><a href="../../../Facebook/WebDriver/Remote/RemoteWebElement.html"><abbr title="Facebook\WebDriver\Remote\RemoteWebElement">RemoteWebElement</abbr></a></td>
+            <td></td>
+        </tr>
+    </table>
+
+            
+            
+                    </div>
+    </div>
+
+            </div>
+                    <div class="method-item">
+                    <h3 id="method_castToDesiredCapabilitiesObject">
+        <div class="location">in <a href="../../../Facebook/WebDriver/Remote/RemoteWebDriver.html#method_castToDesiredCapabilitiesObject"><abbr title="Facebook\WebDriver\Remote\RemoteWebDriver">RemoteWebDriver</abbr></a> at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Remote/RemoteWebDriver.php#L596">line 596</a></div>
+        <code>        static    protected        <a href="../../../Facebook/WebDriver/Remote/DesiredCapabilities.html"><abbr title="Facebook\WebDriver\Remote\DesiredCapabilities">DesiredCapabilities</abbr></a>
+    <strong>castToDesiredCapabilitiesObject</strong>(array|<a href="../../../Facebook/WebDriver/Remote/DesiredCapabilities.html"><abbr title="Facebook\WebDriver\Remote\DesiredCapabilities">DesiredCapabilities</abbr></a>|null $desired_capabilities = null)
+        </code>
+    </h3>
+    <div class="details">
+            
+    
+
+                    <div class="method-description">
+                                    <p>Cast legacy types (array or null) to DesiredCapabilities object. To be removed in future when instance of
+DesiredCapabilities will be required.</p>                                </div>
+                <div class="tags">
+                            <h4>Parameters</h4>
+
+                    <table class="table table-condensed">
+                    <tr>
+                <td>array|<a href="../../../Facebook/WebDriver/Remote/DesiredCapabilities.html"><abbr title="Facebook\WebDriver\Remote\DesiredCapabilities">DesiredCapabilities</abbr></a>|null</td>
+                <td>$desired_capabilities</td>
+                <td></td>
+            </tr>
+            </table>
+
+            
+                            <h4>Return Value</h4>
+
+                    <table class="table table-condensed">
+        <tr>
+            <td><a href="../../../Facebook/WebDriver/Remote/DesiredCapabilities.html"><abbr title="Facebook\WebDriver\Remote\DesiredCapabilities">DesiredCapabilities</abbr></a></td>
+            <td></td>
+        </tr>
+    </table>
+
+            
+            
+                    </div>
+    </div>
+
+            </div>
+                    <div class="method-item">
                     <h3 id="method_start">
-        <div class="location">at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Chrome/ChromeDriver.php#L27">line 27</a></div>
+        <div class="location">at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Chrome/ChromeDriver.php#L27">line 27</a></div>
         <code>        static            
     <strong>start</strong>(<a href="../../../Facebook/WebDriver/Remote/DesiredCapabilities.html"><abbr title="Facebook\WebDriver\Remote\DesiredCapabilities">DesiredCapabilities</abbr></a> $desired_capabilities = null, <a href="../../../Facebook/WebDriver/Chrome/ChromeDriverService.html"><abbr title="Facebook\WebDriver\Chrome\ChromeDriverService">ChromeDriverService</abbr></a> $service = null)
         </code>
@@ -1896,7 +1935,7 @@ block until the callback is invoked.</p>            </div>
             </div>
                     <div class="method-item">
                     <h3 id="method_startSession">
-        <div class="location">at         <a href="https://github.com/facebook/php-webdriver/blob/1.3.0/lib/Chrome/ChromeDriver.php#L42">line 42</a></div>
+        <div class="location">at         <a href="https://github.com/facebook/php-webdriver/blob/1.4.0/lib/Chrome/ChromeDriver.php#L42">line 42</a></div>
         <code>                    
     <strong>startSession</strong>(<a href="../../../Facebook/WebDriver/Remote/DesiredCapabilities.html"><abbr title="Facebook\WebDriver\Remote\DesiredCapabilities">DesiredCapabilities</abbr></a> $desired_capabilities)
         </code>
