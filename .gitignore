@@ -11,3 +11,5 @@ logs/
 *~
 *.swp
 .idea
+config.bat
+node_modules
